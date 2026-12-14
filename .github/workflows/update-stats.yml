@@ -1,0 +1,59 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Run daily at 03:17 UTC
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-stats.yml'
+      - '.github/scripts/generate-wakatime.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: true
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate WakaTime SVG cards
+        env:
+          WAKATIME_USERNAME: afragXD
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_RANGE: all_time
+        run: node .github/scripts/generate-wakatime.mjs
+
+      - name: Generate Contribution Snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-dark.svg?color_snake=#38bdf8&color_dots=#161b22,#1e293b,#2c445c,#386787,#7dd3fc
+            assets/generated/snake-light.svg?color_snake=#0284c7&color_dots=#ebedf0,#cbd5e1,#94a3b8,#475569,#0f172a
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/
+          if git diff --cached --quiet; then
+            echo "No stat changes to commit."
+          else
+            git commit -m "chore(stats): update WakaTime and contribution snake SVGs"
+            git push
+          fi

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" fill="none" role="img" aria-label="Contribution graph snake awaiting first sync">
+  <rect x="1" y="1" width="898" height="138" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="450" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">
+    CONTRIBUTION SNAKE // AWAITING FIRST GITHUB ACTIONS SYNC
+  </text>
+</svg>
