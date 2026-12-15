@@ -17,7 +17,7 @@
     <line x1="0" y1="40" x2="900" y2="40" stroke="#21262d" stroke-width="1" />
     <circle cx="32" cy="20" r="3" fill="#38bdf8" />
     <text x="44" y="24" class="mono" font-size="11" fill="#8b949e" letter-spacing="1.3">WAKATIME // CODING TELEMETRY</text>
-    <text x="868" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#6e7681" letter-spacing="0.8">TOTAL: 3,050 HRS 35 MINS  ·  AVG: 3 HRS 44 MINS/DAY</text>
+    <text x="868" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#6e7681" letter-spacing="0.8">TOTAL: 3,051 HRS 22 MINS  ·  AVG: 3 HRS 44 MINS/DAY</text>
 
     <!-- Language breakdown -->
     
@@ -56,7 +56,7 @@
     <g transform="translate(470, 69)">
       <circle cx="4" cy="-4" r="3" fill="#34d399" />
       <text x="15" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Markdown</text>
-      <text x="346" y="0" text-anchor="end" class="mono" font-size="11" fill="#6e7681">58 hrs 14 mins</text>
+      <text x="346" y="0" text-anchor="end" class="mono" font-size="11" fill="#6e7681">58 hrs 18 mins</text>
       <text x="398" y="0" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#8b949e">1.9%</text>
       <rect x="0" y="9" width="398" height="5" rx="2.5" fill="#21262d" />
       <rect x="0" y="9" width="13" height="5" rx="2.5" fill="#34d399" />
@@ -89,7 +89,7 @@
     <!-- Bottom metadata bar -->
     <line x1="0" y1="192" x2="900" y2="192" stroke="#21262d" stroke-width="1" />
     <text x="32" y="213" class="mono" font-size="10" fill="#6e7681" letter-spacing="1">RANGE: ALL TIME  ·  USER: @afragXD</text>
-    <text x="868" y="213" text-anchor="end" class="mono" font-size="10" fill="#6e7681" letter-spacing="0.8">SYNCED: 2026-12-14 UTC</text>
+    <text x="868" y="213" text-anchor="end" class="mono" font-size="10" fill="#6e7681" letter-spacing="0.8">SYNCED: 2026-12-15 UTC</text>
   </g>
 
   <rect x="1" y="1" width="898" height="226" rx="10" stroke="#30363d" stroke-width="1" />
