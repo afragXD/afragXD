@@ -89,7 +89,7 @@
     <!-- Bottom metadata bar -->
     <line x1="0" y1="192" x2="900" y2="192" stroke="#e2e8f0" stroke-width="1" />
     <text x="32" y="213" class="mono" font-size="10" fill="#64748b" letter-spacing="1">RANGE: ALL TIME  ·  USER: @afragXD</text>
-    <text x="868" y="213" text-anchor="end" class="mono" font-size="10" fill="#64748b" letter-spacing="0.8">SYNCED: 2026-12-24 UTC</text>
+    <text x="868" y="213" text-anchor="end" class="mono" font-size="10" fill="#64748b" letter-spacing="0.8">SYNCED: 2026-12-25 UTC</text>
   </g>
 
   <rect x="1" y="1" width="898" height="226" rx="10" stroke="#d0d7de" stroke-width="1" />
